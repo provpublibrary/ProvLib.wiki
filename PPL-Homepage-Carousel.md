@@ -6,7 +6,7 @@ The Carousel displays the eight most recent Posts with the category `homepage`. 
 ### Add a new post to the Carousel
 
 * WP Dashboard > Posts > Add New
-* Set category to homepage
+* Set category to `homepage`
 * Set Featured Image
 * Add text and HTML in either the WP Dashboard Text Editor, or using the drag-and-drop Beaver Builder plugin.
 * Publish
